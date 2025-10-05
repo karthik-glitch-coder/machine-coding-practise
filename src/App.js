@@ -1,12 +1,12 @@
 import "./App.css";
-import ValidateOTP from "./Components/ValidateOTP";
-
-//Video details - OTP input (NamasteDev Crack FE interview - Ep-05 | OTP Input)
+import ProgressBar from "./Components/ProgressBar";
+//import ValidateOTP from "./Components/ValidateOTP";
 
 function App() {
   return (
     <div className="App">
-      <ValidateOTP />
+      {/* <ValidateOTP /> */}
+      <ProgressBar />
     </div>
   );
 }

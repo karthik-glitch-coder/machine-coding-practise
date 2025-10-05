@@ -9,3 +9,17 @@
   text-align: center;
   margin: 3px;
 }
+
+.outer {
+  margin: 20px;
+  border: 2px solid black;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.inner {
+  background-color: green;
+  padding: 2px;
+  text-align: right;
+  transition: 1s ease-in;
+}

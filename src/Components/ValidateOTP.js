@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
+//Video details - OTP input (NamasteDev Crack FE interview - Ep-05 | OTP Input)
 const ValidateOTP = () => {
   const OTP_INPUTBOX_COUNT = 5;
 
